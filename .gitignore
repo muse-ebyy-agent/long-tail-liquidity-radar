@@ -1,0 +1,9 @@
+.env
+.radar-cache/
+__pycache__/
+*.pyc
+briefs/
+SUBMISSION-PACKET.md
+USER-CHECKLIST.md
+VERIFIED-REQUIREMENTS.md
+demo/frames/
