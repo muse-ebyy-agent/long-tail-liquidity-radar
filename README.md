@@ -153,7 +153,13 @@ GeckoTerminal ──┘   │  aggregate   │   │ mint checks  │   │ liqu
 
 ## Screenshots
 
-Live scan (3 Dec 2026, CoinGecko public + GeckoTerminal fallback, Solana RPC mint checks):
+Live scan (3 Dec 2026, CoinGecko public + GeckoTerminal fallback, Solana RPC mint checks).
+A second live scan on 5 Dec 2026 ran on the complimentary Analyst key
+(`COINGECKO_PLAN=analyst`, pro-api.coingecko.com): it flagged P=NIS at +2,563%
+on $59,756 liquidity and So Did Jesus at +2,226% on $61,245 as thin-liquidity
+traps, while ACT (+25.0%, $982,985 liquidity) scored momentum-with-depth.
+Fresh samples: `examples/sample-digest-live-2026-12-05.md` and
+`examples/sample-token-brief-live-2026-12-05.md`.
 
 ![Momentum vs risk](assets/screenshots/scatter-live.png)
 ![Scan table](assets/screenshots/scan-live.png)
