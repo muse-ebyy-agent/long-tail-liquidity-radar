@@ -153,13 +153,19 @@ GeckoTerminal ──┘   │  aggregate   │   │ mint checks  │   │ liqu
 
 ## Screenshots
 
-Live scan (3 Dec 2026, CoinGecko public + GeckoTerminal fallback, Solana RPC mint checks).
-A second live scan on 5 Dec 2026 ran on the complimentary Analyst key
+Live scans on 3, 5 and 8 Dec 2026 (CoinGecko data + Solana RPC mint checks;
+screenshots below are from the 8 Dec run).
+The 5 Dec scan ran on the complimentary Analyst key
 (`COINGECKO_PLAN=analyst`, pro-api.coingecko.com): it flagged P=NIS at +2,563%
 on $59,756 liquidity and So Did Jesus at +2,226% on $61,245 as thin-liquidity
 traps, while ACT (+25.0%, $982,985 liquidity) scored momentum-with-depth.
-Fresh samples: `examples/sample-digest-live-2026-12-05.md` and
-`examples/sample-token-brief-live-2026-12-05.md`.
+The 8 Dec scan (keyless public path, the same one judges get with zero setup)
+scanned 25 tokens and flagged 13 thin-liquidity traps — including Justice For
+Poppy at +1,507.7% on $44.9k liquidity and CATECOIN ($CAT) at +326.2% on
+$5.6k — with zero momentum-with-depth movers that day.
+Fresh samples: `examples/sample-digest-live-2026-12-08.md` and
+`examples/sample-token-brief-live-2026-12-08.md` (5 Dec Analyst samples kept
+alongside).
 
 ![Momentum vs risk](assets/screenshots/scatter-live.png)
 ![Scan table](assets/screenshots/scan-live.png)
