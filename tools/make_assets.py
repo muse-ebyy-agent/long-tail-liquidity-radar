@@ -46,7 +46,9 @@ def scatter(scored, mode_label, path):
     for t in scored:
         ax.scatter(t["momentum"], t["liquidity_risk"], s=90, color=COLORS[t["classification"]],
                    edgecolors="white", linewidths=0.6, zorder=3)
-        ax.annotate(t.get("token_symbol") or "?", (t["momentum"], t["liquidity_risk"]),
+        # Escape $ so matplotlib mathtext does not choke on symbols like GTA$$$$AA.
+        label = (t.get("token_symbol") or "?").replace("$", r"\$")
+        ax.annotate(label, (t["momentum"], t["liquidity_risk"]),
                     fontsize=7.5, color="#e6e8ee", xytext=(4, 4), textcoords="offset points")
     ax.set_xlim(0, 100)
     ax.set_ylim(0, 100)
